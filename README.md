@@ -1,9 +1,9 @@
 <div align="center">
   <img src="docs/brand/logo.webp" width="260" alt="UPI Wrapped logo">
 
-  <h1>UPI Wrapped</h1>
+  <h1>UPI Wrapped 2026 — GPay &amp; Google Pay Wrapped for India</h1>
   <p><strong>Your money. Your people. Your story.</strong></p>
-  <p>Spotify Wrapped-inspired money storytelling for India 🇮🇳</p>
+  <p>Generate your own UPI payment year in review — a Spotify Wrapped-inspired money recap for India 🇮🇳</p>
 
   <a href="#quick-start"><img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-9076FF?style=flat-square&logo=python&logoColor=white"></a>
   <a href="#install-as-an-agent-skill"><img alt="Agent Skill" src="https://img.shields.io/badge/Agent_Skill-Claude_%2F_ChatGPT-FFB45E?style=flat-square"></a>
@@ -25,7 +25,7 @@
 
 > Spotify Wrapped tells you what you listened to. UPI Wrapped tells you where your money moved.
 
-Turn a supported Google Pay (GPay) PDF or normalized UPI CSV into an interactive, animated recap. Discover the people, merchants and everyday habits behind your payments. No bank login, API key or server is required for the local CLI.
+**UPI Wrapped is an independent GPay Wrapped generator and UPI transaction analyzer for India.** Create your 2026 Google Pay Wrapped from a supported transaction statement PDF or normalized UPI CSV. Discover your most frequent payment contacts, top merchants, monthly money movement, biggest transfers and payment habits in an animated year-in-review HTML story. Use the local Python CLI or the reusable Agent Skill for Claude Code, ChatGPT and Codex. No bank login, API key or server is required for local processing.
 
 **Every screenshot below is captured from the running demo using fictional transactions.** No real user's statement, contact names or transaction amounts are published.
 
@@ -34,10 +34,10 @@ Turn a supported Google Pay (GPay) PDF or normalized UPI CSV into an interactive
 <table>
   <tr>
     <td width="50%"><img src="docs/screenshots/cover.png" alt="Actual demo: opening chapter"><br><strong>01 · Money in motion</strong><br>Full-screen animated storytelling.</td>
-    <td width="50%"><img src="docs/screenshots/monthly.png" alt="Actual demo: monthly money movement"><br><strong>04 · Your money seasons</strong><br>Compare monthly incoming and outgoing payments.</td>
+    <td width="50%"><img src="docs/screenshots/monthly.png" alt="GPay Wrapped monthly UPI transaction analysis — fictional demo"><br><strong>04 · Your money seasons</strong><br>Compare monthly incoming and outgoing payments.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/people.png" alt="Actual demo: outgoing contacts leaderboard"><br><strong>07 · Who got the money?</strong><br>Personal payment leaderboards.</td>
+    <td width="50%"><img src="docs/screenshots/people.png" alt="UPI Wrapped top payment contacts leaderboard — fictional demo"><br><strong>07 · Who got the money?</strong><br>Personal payment leaderboards.</td>
     <td width="50%"><img src="docs/screenshots/explorer.png" alt="Actual demo: searchable contact explorer"><br><strong>17 · Every connection</strong><br>Filter and sort contacts, totals and net flows.</td>
   </tr>
 </table>
@@ -120,6 +120,28 @@ Supports the tested English text-based Google Pay PDF layout and a normalized CS
 
 Independent project inspired by annual recap storytelling; not affiliated with Spotify, Google Pay, NPCI or any bank. The project has its own independent visual identity. Not financial or tax advice.
 
+## Frequently asked questions
+
+### How do I get my UPI Wrapped or Google Pay Wrapped for 2026?
+
+Export a supported Google Pay transaction statement PDF for your chosen dates, then run the local generator using the quick-start instructions above. It creates an interactive HTML recap you can open in your browser, including a six-month or full-year recap depending on your statement period.
+
+### Is this the official GPay Wrapped?
+
+No. This is an independent developer project inspired by Spotify Wrapped, not an official Google Pay or NPCI service.
+
+### Can I generate my UPI spending recap without uploading my bank statement to a website?
+
+Yes. The Python CLI reads supported statements locally and generates an offline HTML file. Total outgoing payments are not necessarily personal spending; transfers and other payment purposes need separate classification. Keep the personalized HTML private.
+
+### Can I use UPI Wrapped with Claude Code, ChatGPT or Codex?
+
+Yes, where the Agent Skills feature is supported. Install the reusable skill folder or use the local CLI independently.
+
+### Does UPI Wrapped support PhonePe, Paytm or BHIM?
+
+Only through verified conversion to the documented CSV format. Direct PDF parsing currently targets the supported Google Pay statement layout.
+
 ## Developer notes
 
 ```bash
@@ -134,4 +156,3 @@ The [screenshot workflow](.github/workflows/demo-screenshots.yml) captures actua
   <p>If you like the project, <a href="https://github.com/Sayuj63/upi-wrapped">star it on GitHub</a>.</p>
 </div>
 
-<!-- UPI Wrapped 2026, GPay Wrapped, Google Pay Wrapped, Payment Wrapped, India money recap, Spotify Wrapped-inspired, personal finance visualization, Agent Skills, Claude Code Skills, ChatGPT Skills, Codex Skills, offline HTML, fintech India -->

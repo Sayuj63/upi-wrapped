@@ -1,0 +1,16 @@
+{
+  "self_names": [
+    "Demo Own Account"
+  ],
+  "kinds": {
+    "Demo Metro": "merchant",
+    "Demo Grocery": "merchant",
+    "Demo Family E": "person",
+    "Demo Café": "merchant",
+    "Demo Friend A": "person",
+    "Demo Contact D": "person",
+    "Demo Friend B": "person",
+    "Demo Streaming": "merchant",
+    "Demo Friend C": "person"
+  }
+}
